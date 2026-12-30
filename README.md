@@ -23,6 +23,13 @@ This project uses SQL to answer that from 263 US postings at 196 companies, coll
 `setup.sql` cleans the skill names first. Postings say "excel", "microsoft excel" or "strong excel skills",
 and a plain search for "excel" also matches "excellent communication".
 
+## The dashboard
+`powerbi/JobMarket.pbip` is a Power BI project with the same data, filterable by role. How to open it: `powerbi/STEPS.md`.
+
+![Design preview](powerbi/design-preview.png)
+
+*Design preview drawn from the same data, not a Power BI screenshot.*
+
 ## Run it
 Needs only Python 3.
 

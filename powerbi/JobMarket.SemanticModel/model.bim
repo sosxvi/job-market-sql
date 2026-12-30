@@ -1,0 +1,184 @@
+{
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "jobs",
+        "columns": [
+          {
+            "name": "id",
+            "dataType": "int64",
+            "sourceColumn": "id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "company",
+            "dataType": "string",
+            "sourceColumn": "company",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "title",
+            "dataType": "string",
+            "sourceColumn": "title",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "role",
+            "dataType": "string",
+            "sourceColumn": "role",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "job_type",
+            "dataType": "string",
+            "sourceColumn": "job_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "location",
+            "dataType": "string",
+            "sourceColumn": "location",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "state",
+            "dataType": "string",
+            "sourceColumn": "state",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "remote",
+            "dataType": "int64",
+            "sourceColumn": "remote",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "posted",
+            "dataType": "string",
+            "sourceColumn": "posted",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "role_name",
+            "dataType": "string",
+            "sourceColumn": "role_name",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "jobs",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/sosxvi/job-market-sql/main/powerbi/jobs.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Blanks = Table.ReplaceValue(Headers, \"\", null, Replacer.ReplaceValue, {\"state\"}),",
+                "    Typed = Table.TransformColumnTypes(Blanks, {{\"id\", Int64.Type}, {\"company\", type text}, {\"title\", type text}, {\"role\", type text}, {\"job_type\", type text}, {\"location\", type text}, {\"state\", type text}, {\"remote\", Int64.Type}, {\"posted\", type text}, {\"role_name\", type text}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Postings",
+            "expression": "DISTINCTCOUNT(jobs[id])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Companies",
+            "expression": "DISTINCTCOUNT(jobs[company])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Internships %",
+            "expression": "DIVIDE(CALCULATE([Postings], KEEPFILTERS(jobs[job_type] = \"internship\")), [Postings])",
+            "formatString": "0%"
+          },
+          {
+            "name": "Skill postings",
+            "expression": "DISTINCTCOUNT(job_skills[job_id])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "SQL + Power BI %",
+            "expression": [
+              "VAR wantSql = CALCULATETABLE(VALUES(job_skills[job_id]), job_skills[skill] = \"SQL\")",
+              "VAR wantBi = CALCULATETABLE(VALUES(job_skills[job_id]), job_skills[skill] = \"Power BI\")",
+              "RETURN DIVIDE(COUNTROWS(INTERSECT(wantSql, wantBi)) + 0, [Postings])"
+            ],
+            "formatString": "0%"
+          },
+          {
+            "name": "State postings",
+            "expression": [
+              "VAR states = FILTER(ALLSELECTED(jobs[state]), NOT ISBLANK(jobs[state]))",
+              "RETURN IF(HASONEVALUE(jobs[state]) && NOT ISBLANK(SELECTEDVALUE(jobs[state])) && RANKX(states, [Postings], , DESC, Skip) <= 10, [Postings])"
+            ],
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "job_skills",
+        "columns": [
+          {
+            "name": "job_id",
+            "dataType": "int64",
+            "sourceColumn": "job_id",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "skill",
+            "dataType": "string",
+            "sourceColumn": "skill",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "job_skills",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(Web.Contents(\"https://raw.githubusercontent.com/sosxvi/job-market-sql/main/powerbi/job_skills.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"job_id\", Int64.Type}, {\"skill\", type text}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "jobs_to_skills",
+        "fromTable": "job_skills",
+        "fromColumn": "job_id",
+        "toTable": "jobs",
+        "toColumn": "id",
+        "crossFilteringBehavior": "bothDirections"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}
