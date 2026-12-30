@@ -1,0 +1,1028 @@
+﻿job_id,skill
+1,Python
+2,Active Directory
+2,Data visualization
+2,Networking
+2,Ticketing systems
+2,Troubleshooting
+3,CCNA or CompTIA cert
+3,Linux
+3,Networking
+3,Python
+3,Troubleshooting
+4,CCNA or CompTIA cert
+4,Linux
+4,Python
+4,Troubleshooting
+5,Cisco or Juniper
+5,Linux
+5,Networking
+5,Python
+5,Troubleshooting
+7,Cisco or Juniper
+7,Linux
+7,Networking
+7,Python
+7,Troubleshooting
+9,Cisco or Juniper
+9,Linux
+9,Networking
+9,Python
+9,Troubleshooting
+19,Communication
+19,Excel
+19,Microsoft Office
+21,Data visualization
+22,Communication
+22,Data visualization
+30,Communication
+31,Communication
+35,Data visualization
+35,Excel
+35,Microsoft Office
+35,Power BI
+36,Power BI
+36,Python
+36,SQL
+38,Data visualization
+38,Microsoft Office
+38,Python
+38,SQL
+43,Power BI
+43,SQL
+49,Communication
+49,Power BI
+49,Python
+49,SQL
+51,Python
+52,Communication
+52,Linux
+52,Networking
+52,Python
+52,Troubleshooting
+53,Communication
+53,Linux
+53,Networking
+53,Troubleshooting
+54,"Cloud (AWS, Azure, GCP)"
+54,Excel
+54,Power BI
+54,Python
+54,SQL
+56,Data visualization
+56,Excel
+58,"Cloud (AWS, Azure, GCP)"
+58,Excel
+58,Power BI
+58,Python
+58,SQL
+58,Tableau
+59,Data visualization
+59,Excel
+59,Git
+59,Power BI
+59,Python
+59,SQL
+59,Tableau
+60,Communication
+60,Data visualization
+60,Excel
+60,Power BI
+60,Python
+60,SQL
+60,Tableau
+61,"Cloud (AWS, Azure, GCP)"
+61,Python
+61,SQL
+64,Communication
+64,Excel
+65,"Cloud (AWS, Azure, GCP)"
+65,Communication
+65,Customer service
+65,Git
+70,Data visualization
+70,Python
+70,SQL
+72,Excel
+74,Data visualization
+74,Excel
+74,Power BI
+74,Tableau
+77,"Cloud (AWS, Azure, GCP)"
+77,Communication
+77,Data visualization
+77,Excel
+77,Power BI
+77,Python
+77,SQL
+77,Tableau
+78,Communication
+78,Excel
+78,Python
+78,SQL
+84,SQL
+84,Tableau
+85,Excel
+86,Communication
+86,Excel
+86,SQL
+88,Data visualization
+88,Excel
+88,Power BI
+88,Python
+88,SQL
+89,Data visualization
+89,Excel
+89,Power BI
+89,Python
+89,SQL
+90,Data visualization
+90,Excel
+90,Power BI
+93,"Cloud (AWS, Azure, GCP)"
+93,Communication
+93,Data visualization
+94,Excel
+94,Microsoft Office
+94,Power BI
+94,Tableau
+97,Communication
+97,Excel
+97,Microsoft Office
+99,Communication
+99,Data visualization
+99,Power BI
+99,Python
+99,SQL
+99,Tableau
+100,Data visualization
+100,Excel
+100,Power BI
+100,SQL
+102,Data visualization
+102,Excel
+102,Power BI
+102,Tableau
+109,"Cloud (AWS, Azure, GCP)"
+109,Excel
+109,Power BI
+109,SQL
+110,Data visualization
+110,Excel
+110,Microsoft Office
+110,Power BI
+117,Excel
+117,Power BI
+117,Tableau
+120,Excel
+120,Power BI
+120,SQL
+121,Communication
+121,Data visualization
+121,Excel
+121,Power BI
+121,Python
+121,SQL
+121,Tableau
+125,Excel
+125,Power BI
+125,SQL
+125,Troubleshooting
+126,Communication
+126,Data visualization
+126,Excel
+132,Cisco or Juniper
+132,Linux
+132,Python
+132,Troubleshooting
+133,Communication
+133,Data visualization
+137,Data visualization
+137,Excel
+137,Power BI
+137,Python
+137,SQL
+140,Communication
+140,Data visualization
+140,Excel
+140,Power BI
+140,Tableau
+143,Communication
+143,Git
+143,Power BI
+143,Python
+143,SQL
+143,Tableau
+145,CCNA or CompTIA cert
+145,Linux
+145,Troubleshooting
+146,Networking
+146,Troubleshooting
+151,Excel
+151,Power BI
+151,Python
+151,SQL
+151,Tableau
+152,Excel
+152,Microsoft Office
+152,Power BI
+152,SQL
+153,CCNA or CompTIA cert
+153,"Cloud (AWS, Azure, GCP)"
+153,Communication
+153,Networking
+153,Python
+153,Troubleshooting
+155,Communication
+155,Ticketing systems
+155,Troubleshooting
+158,Data visualization
+158,Networking
+158,Python
+158,SQL
+160,Excel
+163,Python
+163,SQL
+166,Excel
+166,Power BI
+166,SQL
+167,Cisco or Juniper
+167,Linux
+167,Networking
+167,Python
+167,Troubleshooting
+170,Data visualization
+170,Excel
+170,Power BI
+170,Tableau
+171,Communication
+171,Excel
+171,Microsoft Office
+172,Communication
+173,Data visualization
+173,Excel
+173,Power BI
+173,SQL
+173,Tableau
+174,Data visualization
+174,Excel
+174,Power BI
+174,SQL
+174,Tableau
+176,Python
+176,SQL
+177,Communication
+177,Data visualization
+177,Power BI
+177,Python
+177,SQL
+179,Excel
+179,Power BI
+179,Python
+179,SQL
+180,Active Directory
+180,Microsoft Office
+180,Networking
+180,Troubleshooting
+184,Data visualization
+184,Git
+184,Python
+184,SQL
+188,Communication
+188,Data visualization
+188,Excel
+188,Power BI
+188,SQL
+188,Tableau
+189,Communication
+190,Data visualization
+190,Power BI
+190,Python
+190,SQL
+190,Tableau
+191,Communication
+193,Data visualization
+193,Python
+193,SQL
+193,Tableau
+197,Communication
+197,Excel
+197,Microsoft Office
+199,Power BI
+199,Python
+199,SQL
+199,Tableau
+200,Power BI
+200,Python
+200,SQL
+200,Tableau
+201,Communication
+201,Data visualization
+202,Communication
+202,Data visualization
+202,Excel
+202,Power BI
+202,Python
+202,SQL
+202,Tableau
+203,Customer service
+203,Linux
+203,Networking
+203,Troubleshooting
+206,Git
+206,Power BI
+206,Python
+206,SQL
+206,Tableau
+207,Communication
+207,SQL
+207,Troubleshooting
+214,Data visualization
+214,Excel
+214,Microsoft Office
+214,Power BI
+214,SQL
+215,Data visualization
+215,Excel
+215,Power BI
+217,"Cloud (AWS, Azure, GCP)"
+217,Excel
+217,SQL
+219,Communication
+219,Excel
+219,Power BI
+219,Python
+219,SQL
+219,Tableau
+220,Excel
+220,Microsoft Office
+220,Power BI
+220,SQL
+224,Communication
+224,Data visualization
+224,Power BI
+224,Python
+224,SQL
+224,Tableau
+225,Communication
+225,Git
+225,Python
+225,SQL
+226,Excel
+226,Power BI
+226,Python
+226,SQL
+226,Tableau
+227,Excel
+227,Git
+227,Power BI
+227,Python
+227,SQL
+227,Tableau
+228,Communication
+228,Data visualization
+228,Excel
+228,Power BI
+228,SQL
+229,Power BI
+229,Python
+229,SQL
+230,Excel
+231,Customer service
+231,Microsoft Office
+231,Networking
+231,Ticketing systems
+231,Troubleshooting
+233,CCNA or CompTIA cert
+233,Cisco or Juniper
+233,Linux
+233,Networking
+233,Python
+233,Troubleshooting
+234,Communication
+234,Data visualization
+234,Excel
+234,Power BI
+234,Tableau
+235,Excel
+235,Microsoft Office
+235,Power BI
+235,SQL
+240,Networking
+240,Troubleshooting
+242,Active Directory
+242,Microsoft Office
+242,Troubleshooting
+243,Excel
+243,Python
+243,SQL
+243,Troubleshooting
+244,Communication
+244,Excel
+244,Power BI
+244,SQL
+244,Tableau
+248,Communication
+250,Data visualization
+250,Git
+250,Linux
+250,Python
+250,SQL
+250,Troubleshooting
+251,Data visualization
+251,Excel
+251,Power BI
+251,Tableau
+252,Data visualization
+252,Excel
+253,Communication
+253,Data visualization
+253,Power BI
+253,Python
+253,SQL
+253,Tableau
+254,Excel
+254,Microsoft Office
+254,Power BI
+254,SQL
+254,Tableau
+255,Excel
+255,SQL
+256,Communication
+256,Excel
+256,Microsoft Office
+257,Linux
+257,Networking
+257,Ticketing systems
+257,Troubleshooting
+262,Excel
+264,Data visualization
+264,Excel
+264,Power BI
+264,Python
+264,SQL
+264,Tableau
+265,"Cloud (AWS, Azure, GCP)"
+265,Python
+266,Communication
+266,Excel
+267,Communication
+267,Excel
+267,Microsoft Office
+268,Data visualization
+268,Excel
+268,Power BI
+268,Python
+268,SQL
+268,Tableau
+269,CCNA or CompTIA cert
+269,Cisco or Juniper
+269,Customer service
+269,Networking
+269,Python
+269,SQL
+269,Troubleshooting
+271,Excel
+271,Microsoft Office
+272,Data visualization
+272,Excel
+272,Power BI
+272,Python
+272,SQL
+272,Tableau
+273,Excel
+273,Power BI
+273,Python
+273,SQL
+273,Tableau
+275,Communication
+275,Excel
+275,Python
+275,SQL
+278,"Cloud (AWS, Azure, GCP)"
+278,Communication
+278,Customer service
+278,Excel
+278,Git
+278,Microsoft Office
+278,Power BI
+278,Python
+278,SQL
+278,Troubleshooting
+280,Active Directory
+280,Customer service
+280,Linux
+280,Microsoft Office
+280,Networking
+280,Python
+280,Ticketing systems
+280,Troubleshooting
+282,Excel
+283,CCNA or CompTIA cert
+283,Cisco or Juniper
+283,Linux
+283,Networking
+283,Python
+283,Troubleshooting
+286,Communication
+286,Data visualization
+286,Excel
+286,Microsoft Office
+286,Power BI
+286,SQL
+286,Tableau
+287,Excel
+287,Power BI
+287,SQL
+287,Tableau
+288,Communication
+288,Customer service
+288,Ticketing systems
+288,Troubleshooting
+289,CCNA or CompTIA cert
+289,Cisco or Juniper
+289,Linux
+289,Networking
+289,Python
+289,Troubleshooting
+290,Cisco or Juniper
+290,Linux
+290,Networking
+290,Python
+290,Troubleshooting
+293,Communication
+293,Excel
+293,Power BI
+293,Python
+293,SQL
+293,Tableau
+295,Excel
+295,Git
+295,Power BI
+295,Python
+295,SQL
+296,Communication
+296,Excel
+296,Microsoft Office
+296,Power BI
+296,Troubleshooting
+297,Linux
+297,Networking
+297,Ticketing systems
+297,Troubleshooting
+299,Excel
+299,Power BI
+299,Python
+299,SQL
+302,Communication
+302,Excel
+302,Microsoft Office
+304,CCNA or CompTIA cert
+304,Cisco or Juniper
+304,Linux
+304,Networking
+304,Python
+304,Troubleshooting
+305,Power BI
+305,SQL
+305,Troubleshooting
+309,Data visualization
+309,Power BI
+309,SQL
+309,Tableau
+310,Communication
+310,Data visualization
+310,Power BI
+315,Data visualization
+315,Excel
+315,Power BI
+315,SQL
+315,Tableau
+316,Communication
+316,Excel
+316,Power BI
+316,SQL
+316,Tableau
+317,Data visualization
+317,Excel
+317,Microsoft Office
+317,Power BI
+317,Python
+317,SQL
+317,Tableau
+318,Data visualization
+318,Power BI
+318,Python
+318,SQL
+318,Tableau
+320,Communication
+320,Excel
+320,Microsoft Office
+320,Power BI
+320,Python
+320,SQL
+320,Tableau
+322,Customer service
+322,Networking
+322,Troubleshooting
+324,Data visualization
+324,Power BI
+324,Python
+324,Tableau
+326,Power BI
+326,Python
+326,SQL
+326,Tableau
+327,Data visualization
+327,Excel
+327,Python
+327,SQL
+329,Communication
+329,Excel
+329,Power BI
+329,SQL
+330,"Cloud (AWS, Azure, GCP)"
+330,Communication
+330,Excel
+330,Microsoft Office
+330,Power BI
+330,Python
+330,SQL
+334,Excel
+334,Microsoft Office
+334,Power BI
+334,Tableau
+336,CCNA or CompTIA cert
+336,Cisco or Juniper
+336,Linux
+336,Troubleshooting
+337,Communication
+337,Power BI
+337,Python
+337,SQL
+341,Communication
+341,Troubleshooting
+342,Communication
+342,Data visualization
+342,Python
+342,SQL
+342,Ticketing systems
+342,Troubleshooting
+343,Data visualization
+343,Excel
+343,Microsoft Office
+343,Power BI
+343,Tableau
+348,Communication
+348,Data visualization
+348,Excel
+348,Power BI
+348,Python
+348,SQL
+348,Tableau
+349,Communication
+349,Excel
+349,Power BI
+349,Python
+349,SQL
+350,Communication
+350,Excel
+350,Power BI
+352,Active Directory
+352,Communication
+352,Customer service
+352,Linux
+352,Networking
+352,Python
+352,Troubleshooting
+353,"Cloud (AWS, Azure, GCP)"
+353,Communication
+353,Customer service
+353,Data visualization
+353,Power BI
+353,SQL
+353,Tableau
+354,Excel
+354,Microsoft Office
+354,Power BI
+354,Python
+354,SQL
+356,Communication
+356,Troubleshooting
+357,Excel
+357,Power BI
+357,SQL
+357,Tableau
+360,Data visualization
+360,Python
+362,Data visualization
+362,Excel
+362,Python
+362,SQL
+362,Tableau
+365,Python
+365,SQL
+367,Data visualization
+367,Excel
+367,Python
+367,SQL
+368,Communication
+368,Data visualization
+368,Excel
+368,Power BI
+368,Tableau
+369,Data visualization
+369,Excel
+369,Python
+369,SQL
+371,Data visualization
+371,Excel
+377,Communication
+377,Data visualization
+377,Git
+377,Python
+377,SQL
+378,Communication
+378,Excel
+378,Power BI
+378,Python
+381,Communication
+381,Excel
+381,Power BI
+381,SQL
+381,Troubleshooting
+384,Data visualization
+384,Excel
+384,Power BI
+384,Python
+384,SQL
+384,Tableau
+386,Communication
+386,Customer service
+386,Microsoft Office
+386,Python
+386,Tableau
+387,Communication
+387,Excel
+387,Power BI
+387,Tableau
+388,Excel
+388,Power BI
+388,Python
+388,SQL
+388,Tableau
+389,Power BI
+389,Python
+389,SQL
+389,Tableau
+390,Communication
+390,Data visualization
+390,Excel
+390,Microsoft Office
+390,Power BI
+390,SQL
+391,Active Directory
+391,Microsoft Office
+391,Networking
+391,Troubleshooting
+396,Communication
+396,Data visualization
+396,Excel
+396,Power BI
+396,Tableau
+396,Troubleshooting
+398,Excel
+398,Microsoft Office
+398,Power BI
+398,Python
+398,SQL
+398,Tableau
+402,Data visualization
+402,Excel
+402,Power BI
+402,SQL
+405,Linux
+405,Networking
+405,Python
+405,Troubleshooting
+406,Excel
+406,Troubleshooting
+407,Communication
+407,Excel
+407,Power BI
+407,Python
+407,Tableau
+408,Excel
+409,Data visualization
+409,Excel
+409,Power BI
+410,Data visualization
+410,Excel
+410,Power BI
+410,SQL
+411,Excel
+411,Power BI
+411,Python
+411,SQL
+411,Tableau
+414,Data visualization
+414,Excel
+414,Power BI
+414,SQL
+415,Data visualization
+415,Excel
+415,Power BI
+415,Python
+415,SQL
+415,Tableau
+418,Excel
+418,Git
+418,Python
+418,SQL
+420,Excel
+420,Power BI
+420,Tableau
+421,Excel
+421,Microsoft Office
+424,Excel
+424,Power BI
+424,SQL
+425,SQL
+428,Communication
+428,Data visualization
+428,Excel
+428,Microsoft Office
+428,Power BI
+428,Tableau
+433,Communication
+433,Data visualization
+433,Excel
+433,Power BI
+434,Data visualization
+434,Excel
+434,Microsoft Office
+434,Power BI
+434,SQL
+434,Tableau
+434,Troubleshooting
+435,Data visualization
+435,Excel
+435,SQL
+435,Tableau
+436,Excel
+436,Power BI
+436,SQL
+440,Excel
+440,Microsoft Office
+440,SQL
+441,Excel
+441,Microsoft Office
+441,Python
+441,SQL
+442,Communication
+442,Customer service
+442,Excel
+442,Microsoft Office
+442,Troubleshooting
+443,Communication
+443,Data visualization
+443,Excel
+443,Power BI
+444,Data visualization
+444,Excel
+444,Microsoft Office
+445,Excel
+445,Power BI
+445,SQL
+446,"Cloud (AWS, Azure, GCP)"
+446,Power BI
+446,Python
+446,SQL
+447,Excel
+447,Power BI
+447,Tableau
+449,Excel
+449,Power BI
+449,Python
+449,SQL
+450,Customer service
+450,Data visualization
+450,Excel
+450,Microsoft Office
+450,Power BI
+450,Python
+450,SQL
+450,Tableau
+451,Data visualization
+451,Excel
+451,Power BI
+451,SQL
+451,Tableau
+452,Data visualization
+452,Excel
+452,Power BI
+455,Data visualization
+455,Excel
+455,SQL
+455,Troubleshooting
+460,Data visualization
+460,Excel
+460,Microsoft Office
+460,Power BI
+460,Tableau
+461,Excel
+461,Microsoft Office
+461,Power BI
+462,Data visualization
+462,Microsoft Office
+463,Microsoft Office
+465,Data visualization
+465,Excel
+465,Power BI
+465,Python
+465,SQL
+468,Data visualization
+468,Git
+468,Python
+468,SQL
+470,Communication
+470,Excel
+471,Communication
+471,Data visualization
+471,Excel
+471,Power BI
+471,SQL
+471,Tableau
+474,Communication
+474,Excel
+474,Microsoft Office
+474,Power BI
+474,SQL
+475,Data visualization
+475,Excel
+475,Power BI
+475,SQL
+476,Communication
+476,Excel
+476,Microsoft Office
+477,Communication
+477,Excel
+477,Microsoft Office
+477,Python
+477,SQL
+478,Excel
+478,Power BI
+478,Python
+478,SQL
+480,Excel
+481,Customer service
+481,Excel
+481,Microsoft Office
+482,Communication
+483,Communication
+483,Data visualization
+483,Excel
+483,Power BI
+483,Python
+483,SQL
+483,Tableau
+486,Communication
+487,Excel
+487,Microsoft Office
+487,Power BI
+487,Python
+487,SQL
+488,"Cloud (AWS, Azure, GCP)"
+488,Data visualization
+488,Git
+488,Power BI
+488,Python
+488,SQL
+488,Troubleshooting
+489,Excel
+489,Microsoft Office
+489,Power BI
+489,Python
+489,SQL
+489,Troubleshooting
+490,Communication
+490,Data visualization
+490,Excel
+490,Power BI
+490,SQL
+491,Data visualization
+491,Excel
+491,Power BI
+491,Python
+491,SQL
+493,Data visualization
+493,Excel
+493,Python
+493,SQL
+493,Tableau
+494,Communication
+494,Excel
+494,Microsoft Office
+494,Power BI
+494,Python
+494,SQL
